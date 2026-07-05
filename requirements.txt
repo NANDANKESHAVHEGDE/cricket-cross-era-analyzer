@@ -1,0 +1,5 @@
+pandas>=2.0
+langgraph>=0.2
+litellm>=1.40
+faiss-cpu>=1.8
+pytest>=8.0
